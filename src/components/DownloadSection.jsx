@@ -66,12 +66,12 @@ export default function DownloadSection() {
 
         {/* GOOGLE PLAY BUTTON */}
         <div
-          // onClick={() =>
-          //   window.open(
-          //     "https://play.google.com/store/apps/details?id=com.chatspark.user&hl=en_IN",
-          //     "_blank"
-          //   )
-          // }
+          onClick={() =>
+            window.open(
+              "https://play.google.com/store/apps/details?id=com.hangoutclub.app&pcampaignid=web_share",
+              "_blank"
+            )
+          }
           style={{
             background: "rgba(255,255,255,0.05)",
             border: `1px solid ${colors.cardBorder}`,

@@ -264,7 +264,12 @@ export default function DownloadCTA() {
                   className="w-14 h-14 object-contain flex-shrink-0"
                 />
 
-                <div>
+                <div  onClick={() =>
+                  window.open(
+                    "https://play.google.com/store/apps/details?id=com.hangoutclub.app&pcampaignid=web_share",
+                    "_blank"
+                  )
+                }>
                   <p
                     className="uppercase tracking-[2px]"
                     style={{
