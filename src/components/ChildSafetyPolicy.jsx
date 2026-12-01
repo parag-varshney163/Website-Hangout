@@ -158,7 +158,7 @@ export default function ChildSafetyPolicy() {
                         For all child safety related concerns, please contact:
                     </p>
 
-                    <p style={textStyle}>
+                    {/* <p style={textStyle}>
                         • <strong>Child Safety / Grievance Officer:</strong>{" "}
                         <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
 
@@ -175,6 +175,22 @@ export default function ChildSafetyPolicy() {
                         Sector-2, Gautam Buddha Nagar, Uttar Pradesh 201301, India <br />
 
                         • <strong>Response Time:</strong> We aim to address all child safety complaints within 48 Hours.
+                    </p> */}
+                    <p style={textStyle}>
+                        • <strong>Child Safety / Grievance Officer:</strong>{" "}
+                        <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
+
+                        • <strong>Designated Child Safety Email:</strong>{" "}
+                        <span style={{ color: colors.accent }}>info@chatspark.in</span> <br />
+
+                        • <strong>Grievance Email:</strong>{" "}
+                        <span style={{ color: colors.accent }}>grievance@chatspark.in</span> <br />
+
+                        • <strong>Customer Support:</strong>{" "}
+                        <span style={{ color: colors.accent }}>support@chatspark.in</span> <br />
+
+                        • <strong>Nodal Officer (Law Enforcement):</strong>{" "}
+                        <span style={{ color: colors.accent }}>nodalofficer@chatspark.in</span>
                     </p>
                 </div>
             </div>
