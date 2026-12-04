@@ -151,47 +151,14 @@ export default function ChildSafetyPolicy() {
                 </div>
 
                 {/* SECTION 7 */}
-                <div style={sectionStyle}>
+                {/* <div style={sectionStyle}>
                     <h2 style={headingStyle}>8. Child Safety Point of Contact</h2>
 
                     <p style={textStyle}>
                         For all child safety related concerns, please contact:
                     </p>
 
-                    {/* <p style={textStyle}>
-                        • <strong>Child Safety / Grievance Officer:</strong>{" "}
-                        <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
-
-                        • <strong>Email:</strong>{" "}
-                        <span style={{ color: colors.accent }}>grievance@hangoutclub.in</span> <br />
-
-                        • <strong>Support:</strong>{" "}
-                        <span style={{ color: colors.accent }}>support@hangoutclub.in</span> <br />
-
-                        • <strong>Nodal Officer (Law Enforcement):</strong>{" "}
-                        <span style={{ color: colors.accent }}>nodalofficer@hangoutclub.in</span> <br />
-
-                        • <strong>Address:</strong> HangoutX Media Private Limited, B-128, First Floor,
-                        Sector-2, Gautam Buddha Nagar, Uttar Pradesh 201301, India <br />
-
-                        • <strong>Response Time:</strong> We aim to address all child safety complaints within 48 Hours.
-                    </p> */}
-                    {/* <p style={textStyle}>
-                        • <strong>Child Safety / Grievance Officer:</strong>{" "}
-                        <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
-
-                        • <strong>Designated Child Safety Email:</strong>{" "}
-                        <span style={{ color: colors.accent }}>info@chatspark.in</span> <br />
-
-                        • <strong>Grievance Email:</strong>{" "}
-                        <span style={{ color: colors.accent }}>grievance@chatspark.in</span> <br />
-
-                        • <strong>Customer Support:</strong>{" "}
-                        <span style={{ color: colors.accent }}>support@chatspark.in</span> <br />
-
-                        • <strong>Nodal Officer (Law Enforcement):</strong>{" "}
-                        <span style={{ color: colors.accent }}>nodalofficer@chatspark.in</span>
-                    </p> */}
+                   
                     <p style={textStyle}>
                         For all child safety-related concerns, including reporting Child Sexual Abuse and Exploitation (CSAE) or Child Sexual Abuse Material (CSAM), users can contact our designated Child Safety Officer through the following contact details:
                     </p>
@@ -226,6 +193,32 @@ export default function ChildSafetyPolicy() {
 
                     <p style={textStyle}>
                         Our designated Child Safety Officer is responsible for receiving and addressing child safety concerns, overseeing CSAM prevention practices, coordinating reports with relevant authorities, and ensuring compliance with Google Play's Child Safety Standards and applicable laws.
+                    </p>
+                </div> */}
+                <div style={sectionStyle}>
+                    <h2 style={headingStyle}>8. Child Safety Point of Contact</h2>
+
+                    <p style={textStyle}>
+                        For all child safety-related concerns, including reporting Child Sexual Abuse and Exploitation (CSAE) or Child Sexual Abuse Material (CSAM), please contact our designated Child Safety Officer.
+                    </p>
+
+                    <p style={textStyle}>
+                        <strong>Child Safety Officer:</strong>{" "}
+                        <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span>
+                        <br />
+
+                        <strong>Designated Child Safety Email:</strong>{" "}
+                        <a href="mailto:info@chatspark.in" style={{ color: colors.accent }}>
+                            info@chatspark.in
+                        </a>
+                        <br />
+
+                        <strong>Organisation:</strong>{" "}
+                        <span style={{ color: colors.accent }}>HangoutX Media Private Limited</span>
+                    </p>
+
+                    <p style={textStyle}>
+                        Our designated Child Safety Officer is responsible for handling child safety concerns, CSAM prevention practices, reporting to relevant authorities, and ensuring compliance with Google Play's Child Safety Standards and applicable laws.
                     </p>
                 </div>
             </div>
