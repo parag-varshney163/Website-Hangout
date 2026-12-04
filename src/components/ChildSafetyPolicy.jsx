@@ -209,7 +209,7 @@ export default function ChildSafetyPolicy() {
 
                         <strong>Designated Child Safety Email:</strong>{" "}
                         <a href="mailto:info@chatspark.in" style={{ color: colors.accent }}>
-                            info@chatspark.in
+                            tech@chatspark.in
                         </a>
                         <br />
 
