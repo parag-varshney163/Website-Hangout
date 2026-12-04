@@ -176,7 +176,7 @@ export default function ChildSafetyPolicy() {
 
                         • <strong>Response Time:</strong> We aim to address all child safety complaints within 48 Hours.
                     </p> */}
-                    <p style={textStyle}>
+                    {/* <p style={textStyle}>
                         • <strong>Child Safety / Grievance Officer:</strong>{" "}
                         <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
 
@@ -191,6 +191,41 @@ export default function ChildSafetyPolicy() {
 
                         • <strong>Nodal Officer (Law Enforcement):</strong>{" "}
                         <span style={{ color: colors.accent }}>nodalofficer@chatspark.in</span>
+                    </p> */}
+                    <p style={textStyle}>
+                        For all child safety-related concerns, including reporting Child Sexual Abuse and Exploitation (CSAE) or Child Sexual Abuse Material (CSAM), users can contact our designated Child Safety Officer through the following contact details:
+                    </p>
+
+                    <p style={textStyle}>
+                        • <strong>Child Safety / Grievance Officer:</strong>{" "}
+                        <span style={{ color: colors.accent }}>Mr. Ayush Kumar</span> <br />
+
+                        • <strong>Designated Child Safety Email:</strong>{" "}
+                        <a href="mailto:info@chatspark.in" style={{ color: colors.accent }}>
+                            info@chatspark.in
+                        </a> <br />
+
+                        • <strong>Grievance Email:</strong>{" "}
+                        <a href="mailto:grievance@chatspark.in" style={{ color: colors.accent }}>
+                            grievance@chatspark.in
+                        </a> <br />
+
+                        • <strong>Customer Support:</strong>{" "}
+                        <a href="mailto:support@chatspark.in" style={{ color: colors.accent }}>
+                            support@chatspark.in
+                        </a> <br />
+
+                        • <strong>Nodal Officer (Law Enforcement):</strong>{" "}
+                        <a href="mailto:nodalofficer@chatspark.in" style={{ color: colors.accent }}>
+                            nodalofficer@chatspark.in
+                        </a> <br />
+
+                        • <strong>Organisation:</strong>{" "}
+                        <span style={{ color: colors.accent }}>HangoutX Media Private Limited</span>
+                    </p>
+
+                    <p style={textStyle}>
+                        Our designated Child Safety Officer is responsible for receiving and addressing child safety concerns, overseeing CSAM prevention practices, coordinating reports with relevant authorities, and ensuring compliance with Google Play's Child Safety Standards and applicable laws.
                     </p>
                 </div>
             </div>
